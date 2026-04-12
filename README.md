@@ -5,7 +5,7 @@
 <p><b>🔥 Modern • Reusable • Scalable React Component</b></p>
 <p>💎 Designed for eCommerce & Professional UI Systems</p>
 
-<img src="./assets/preview.gif" alt="Preview" width="800"/>
+<img width="1772" height="861" alt="Image" src="https://github.com/user-attachments/assets/5f6d6454-cd06-445e-8c18-4dd5fe9387ad" />
 
 </div>
 
